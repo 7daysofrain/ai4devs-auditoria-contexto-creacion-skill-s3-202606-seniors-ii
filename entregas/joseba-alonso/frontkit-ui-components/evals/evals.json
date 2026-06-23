@@ -1,0 +1,29 @@
+{
+  "skill_name": "frontkit-ui-components",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm building a details page in our Angular app and next to each row's status I want a little green 'Completado' tag with a coloured dot. Is there something in our UI library for that, and how do I import and use it? Show me the markup.",
+      "expected_output": "Identifies dtech-pill (PillComponent), imports DtechPillModule from @dtech/frontkit-ui, uses type=\"Success\" with projected text 'Completado'. Mentions hideDot/size only as options.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Add a breadcrumb trail to the top of the reports page: Inicio > Informes > Q4. Clicking a crumb should navigate normally. I'm in a standalone component, give me the imports and template.",
+      "expected_output": "Identifies dtech-breadcrumbs, imports DtechBreadcrumbsModule, builds a LinkOptions[] with title/path, binds [items], no itemClick handler needed since default navigation is wanted.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "what inputs does dtech-badge take? i want a blue square badge with a label that says 'Nuevo' on the right side, and how do i import it",
+      "expected_output": "Lists badge inputs (label, labelPosition, colour, shape, showBorder, size), notes it is standalone so import DtechBadgeComponent into imports[], gives markup with colour Blue, shape Squared, labelPosition Right, label 'Nuevo'.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Next to each item in a list I need a small circular icon that shows success or error state visually. What component should I use from frontkit-ui and how do I wire it up?",
+      "expected_output": "Identifies dtech-status-indicator, imports DtechStatusIndicatorModule AND DtechIconModule, uses type=\"Success\"/\"Error\", notes icon is auto-derived from type.",
+      "files": []
+    }
+  ]
+}
